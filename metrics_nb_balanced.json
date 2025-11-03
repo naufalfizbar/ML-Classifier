@@ -1,0 +1,30 @@
+{
+  "acc_test": 0.8857142857142857,
+  "prec_test": 0.8857142857142857,
+  "rec_test": 0.8857142857142857,
+  "f1_test": 0.8857142857142857,
+  "cm_test": [
+    [
+      62,
+      8
+    ],
+    [
+      8,
+      62
+    ]
+  ],
+  "cv_acc_train": 0.9178571428571429,
+  "best_threshold": 0.43,
+  "positive_label": "Menang",
+  "labels_order": [
+    "Kalah",
+    "Menang"
+  ],
+  "features": [
+    "Role",
+    "WinRate_Tim",
+    "Avg_KDA",
+    "Tier",
+    "Hero_Combo"
+  ]
+}
